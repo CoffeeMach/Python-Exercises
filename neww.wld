@@ -1,0 +1,6 @@
+avenues = 10
+streets = 10
+walls = []
+beepers = {
+    (1, 1): 34
+}
